@@ -1,191 +1,170 @@
-<h1 align="center">Hi 👋, I'm Ankul Maurya</h1>
+# Hi 👋, I'm Ankul Kumar
 
-<h3 align="center">
-Python Full Stack Developer | Building Production-Ready Applications | Learning in Public
-</h3>
+### Full Stack Developer | Python | Django | DRF | React.js | REST APIs
 
-<p align="center">
-Passionate about building scalable software, mastering Linux & DevOps, and becoming a better communicator every day.
-</p>
+I am a **Python Full Stack Developer** passionate about building reliable web applications, developing backend services, and creating meaningful user experiences.
 
----
+I have professional experience working with **Python, Django, Django REST Framework, React.js, JavaScript, and databases**, along with practical exposure to Docker, AWS, Git, and CI/CD.
 
-# 👨‍💻 About Me
-
-I'm a **Python Full Stack Developer** with **1+ year of backend development experience**, passionate about building software that solves real-world problems.
-
-I enjoy designing scalable applications, writing clean and maintainable code, and continuously learning modern software engineering practices.
-
-Currently, I'm documenting my entire journey publicly through GitHub and LinkedIn while building production-ready applications and strengthening my engineering skills.
+I enjoy learning by building projects, improving my software engineering skills, and sharing my development journey.
 
 ---
 
-# 🚀 My Journey
+## 👨‍💻 About Me
 
-Everything I'm learning revolves around three pillars.
-
-## 💻 Building Production-Ready Applications
-
-I believe the best way to learn software engineering is by building software used in the real world.
-
-Instead of creating many disconnected CRUD projects, I'm building production-style applications feature by feature.
-
-### 🌐 ProConnect
-
-A professional networking platform inspired by LinkedIn.
-
-Current Features
-
-- User Authentication
-- User Profiles
-- Connections
-- Posts
-- Feed
-- Comments
-- Likes
-- Messaging
-- Notifications
-- Company Pages
-- Job Portal
-- Search
-- Media Upload
-- Docker
-- Deployment
-- CI/CD
+- 💼 Currently working as a **Full Stack Developer at Tech IT Frame**.
+- 🐍 Working with Python backend services and RESTful APIs.
+- ⚙️ Experienced in Django, Django REST Framework, and backend development.
+- ⚛️ Working with React.js, JavaScript, HTML, and CSS for frontend development.
+- 🗄️ Familiar with MySQL, MongoDB, and database-driven applications.
+- ☁️ Practical exposure to AWS, Docker, Git, and CI/CD fundamentals.
+- 🤖 Exploring Generative AI, LangChain, LLMs, and RAG applications.
+- 📚 Continuously improving problem-solving, system design, and technical communication skills.
 
 ---
 
-## 🐧 Linux • DevOps Journey
-Alongside application development, I'm strengthening my engineering fundamentals by learning and practicing every day.
-Current Learning
-- Linux Administration
-- Git GitHub Actions
-- Docker
-- AWS
-- CI/CD
-- Deployment
-- Nginx
-My goal is to become a developer who understands both development and deployment.
+## 🚀 Featured Projects
+
+### 1. SkillSwap Marketplace
+
+**Python | Django | Django REST Framework | MySQL | Docker | AWS**
+
+A skill exchange marketplace that connects people who want to teach and learn different skills.
+
+**Key Features:**
+- User authentication using JWT and refresh tokens.
+- Role-based access control.
+- REST APIs for user profiles and skill listings.
+- Search, filtering, and skill discovery.
+- Relational database design using MySQL and Django ORM.
+- Matching logic for users with complementary skills.
+- Docker-based containerization and AWS deployment.
+
+🔗 **Repository:** [SkillSwap Marketplace](https://github.com/ankulmaurya88/skillswap-marketplace)
+
+### 2. RAG-Based Knowledge Assistant
+
+**Python | Flask | LangChain | FAISS | Google Gemini**
+
+A Retrieval-Augmented Generation application that allows users to upload documents and ask questions about their content.
+
+**Key Features:**
+- Document upload and text extraction.
+- Document chunking and embedding generation.
+- FAISS vector search for retrieving relevant document content.
+- LangChain integration with Google Gemini.
+- Context-aware question answering.
+- REST APIs for document uploads and question-answering workflows.
+
+🔗 **Repository:** [RAG-Based Knowledge Assistant](https://github.com/ankulmaurya88/rag-knowledge-assistant)
+
 ---
 
-## 🎤 Communication Journey
+## 💼 Professional Experience
 
-I'm also working on becoming a better communicator because great engineers don't just write good code—they explain ideas clearly.
+### Full Stack Developer — Tech IT Frame
 
-Every day I'm improving:
+**March 2025 – Present | Bengaluru, India**
 
-- Professional English
-- Grammar
-- Fluency
-- Pronunciation
-- Technical Communication
-- Interview Speaking Skills
-- Public Speaking Confidence
+- Developed and maintained Python backend services and RESTful APIs for an ADAS infotainment system.
+- Contributed to Music Playback, GPS, and Map modules.
+- Designed and maintained APIs for user preferences, location data, and service configurations.
+- Developed React.js frontend components and integrated them with backend REST APIs.
+- Worked with SQL and NoSQL databases, API validation, authentication checks, and exception handling.
+- Performed frontend and backend debugging, API testing, and troubleshooting.
+- Supported application deployment and environment configuration using AWS services.
+- Used Git and GitHub for version control and collaborative development.
+
+### Python Full Stack Developer Intern — Apponix Academy
+
+**August 2024 – February 2025**
+
+- Practiced Python backend development using Python, Django, and Django REST Framework.
+- Developed and tested REST APIs.
+- Worked with MySQL and MongoDB.
+- Practiced frontend development and API integration using React.js and JavaScript.
+- Gained practical exposure to AWS, Git, GitHub, Docker, and CI/CD fundamentals.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Technical Skills
 
-## Languages
-
+### Programming Languages
 - Python
 - JavaScript
 - SQL
 
----
+### Backend Development
+- Django
+- Django REST Framework (DRF)
+- Flask
+- RESTful APIs
+- JWT Authentication
 
-## Generative AI: 
--  LLMs, RAG, Prompt Engineering, Embeddings, Vector Search
-## Machine Learning: 
-- Supervised/Unsupervised Learning, Model Evaluation, Feature Engineering, Recommendation Systems
+### Frontend Development
+- React.js
+- HTML5
+- CSS3
+- Bootstrap
 
----
-## Backend
+### Databases
+- MySQL
+- MongoDB
+- Django ORM
 
-- Django , Django rest framework, Flask
-- Node.js Express
-- REST APIs 
+### Cloud & DevOps
+- AWS
+- Docker
+- Git
+- GitHub Actions
+- CI/CD Fundamentals
+- Linux
 
----
-## Frontend
-- React JavaScript Bootstrap CSS3 HTML5
----
-## Database
-- MySQL, MongoDB,Vector database
----
-## Linux & DevOps
+### Generative AI
+- LangChain
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Embeddings
+- Vector Search
 
-- Linux Docker Docker Compose
-- Git GitHub Actions
-- AWS (Learning)
-
----
-## Tools
-
+### Tools
+- GitHub
 - Postman
-- cursor
+- VS Code
 
 ---
 
-# 💼 Professional Experience
+## 📚 Currently Learning
 
-## Associate Software Engineer
-
-**Adrasti.com**
-
-📍 Bangalore
-
-**February 2025 – February 2026**
-
-Worked on an ADAS-based infotainment platform where I:
-
-- Developed Python REST APIs
-- Built backend services for Music, GPS, and Navigation
-- Designed scalable backend modules
-- Worked with databases
-- Implemented clean architecture
-- Applied logging and validation
-- Collaborated with frontend and system teams
-- Contributed to production-ready backend systems
+- Advanced Python and Django development.
+- Django REST Framework best practices.
+- React.js and frontend architecture.
+- Database design and query optimization.
+- Data Structures and Algorithms.
+- Docker and application deployment.
+- AWS and CI/CD workflows.
+- System design and software architecture.
+- Technical communication.
 
 ---
 
-# 📚 Currently Learning
+## 🎯 My Learning Philosophy
 
-- Production System Design
-- Linux Administration
-- AWS Docker GitHub Actions
-- Gen AI
-- Full Stack Development
-- Data Structures & Algorithms
-- Software Architecture
-- Technical Communication
+> Learn → Build → Test → Improve → Share
+
+I believe the best way to become a better software engineer is through consistent practice and real-world implementation.
+
+Every project, commit, and technical challenge is an opportunity to improve.
 
 ---
 
+## 🤝 Let's Connect
 
----
+- 📧 **Email:** ankulmaurya88@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/ankul-maurya](https://www.linkedin.com/in/ankul-maurya/)
+- 🐙 **GitHub:** [github.com/ankulmaurya88](https://github.com/ankulmaurya88)
 
-# 🌱 My Learning Philosophy
+⭐ Thanks for visiting my GitHub profile!
 
-> Learn → Build → Share → Improve → Repeat
-
-I believe consistent progress beats perfection.
-
-Every repository, every commit, and every LinkedIn post represents one more step toward becoming a better software engineer.
-
----
-
-# 🤝 Let's Connect
-
-📧 **Email**
-
-ankulmaurya88@gmail.com
-
-💼 **LinkedIn**
-
-https://www.linkedin.com/in/ankul-maurya/
-
-⭐ Thanks for visiting my GitHub profile.
-
-If you enjoy building software, learning in public, or discussing technology, let's connect and grow together.
+Let's connect, build, learn, and grow together.
