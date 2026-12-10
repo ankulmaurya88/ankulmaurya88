@@ -2,7 +2,7 @@
 
 ### Full Stack Developer | Python | Django | DRF | React.js | REST APIs
 
-I am a ** Full Stack Developer** passionate about building reliable web applications, developing backend services, and creating meaningful user experiences.
+I am a **Full Stack Developer** passionate about building reliable web applications, developing backend services, and creating meaningful user experiences.
 
 I have professional experience working with **Python, Django, Django REST Framework, React.js, JavaScript, and databases**, along with practical exposure to Docker, AWS, Git, and CI/CD.
 
